@@ -1,8 +1,8 @@
-def tailrec(a,num):
-  if(a>num):
+def tailrec(n):
+  if(n==0):
       return
+  print(n)
+  tailrec(n-1)
   
-  tailrec(a+1,num)
-  print(a)
-n=int(input("Enter n to print 1 ot n :"))
-tailrec(1,n)
+n=int(input("Enter n to print 1 to n :"))
+tailrec(n)
